@@ -1,0 +1,4 @@
+Welcome to the Java-biblioteca_Swing wiki!
+
+
+Proyecto swing en proceso pero con varios menús y opciones que se pueden usar no obstante a un queda buena parte del proyecto se puede usar o mejorar sin problema, no olvidar de configurar la base de datos y tener mysql y las dependencias necesarios para su uso mi recomendación es usar netbeans ya que viene con varias herramientas por defecto como swing pero también se pueden usar otras. Las dependencias usamos Mevan y esta deberían cargarlas automáticamente una vez iniciado el proyecto este usa como base el proyecto anterior que realice librería Java
